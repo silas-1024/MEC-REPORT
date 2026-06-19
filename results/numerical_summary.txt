@@ -1,0 +1,18 @@
+Main Simulation — Numerical Summary
+====================================
+N = 20    theta = 0.035    kappa = 0.06
+Optimal Stackelberg price p* = 1.1167
+Server utility at p*          = 6.3163
+Aggregate edge load at p*     = 6.9565
+
+Scheme                     Welfare  Srv_Util      Load
+------------------------------------------------------
+Centralized optimum        10.7293    0.0000   11.5685
+Proposed Stackelberg        9.1174    6.3163    6.9565
+Unpriced game               7.3816   -9.7552   18.0325
+Full offloading             4.4347    0.0000   20.2169
+Local only                  0.0000    0.0000    0.0000
+
+Welfare gain (Proposed vs Unpriced): 23.5%
+Load reduction (Proposed vs Unpriced): 61.4%
+Welfare ratio (Proposed / Centralized): 85.0%

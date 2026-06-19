@@ -1,0 +1,25 @@
+Supplementary Analysis Results
+==============================
+
+Monte Carlo robustness (30 random seeds):
+- Mean welfare improvement over unpriced game: 20.62% +/- 6.75%.
+- Mean load reduction over unpriced game: 61.41% +/- 1.37%.
+- Mean welfare ratio to centralized optimum: 85.19% +/- 1.05%.
+- Mean Stackelberg price: 1.0844 +/- 0.0559.
+
+Kappa sensitivity endpoints:
+- At kappa=0.0000: p*=0.8500, L_stack=9.0802, W_stack=12.2611.
+- At kappa=0.1500: p*=1.2833, L_stack=4.7946, W_stack=5.9900.
+
+Scalability endpoints:
+- At N=5: welfare ratio=81.66%, iterations=19.10, runtime=0.0237s.
+- At N=120: welfare ratio=89.66%, iterations=36.40, runtime=2.4377s.
+
+Generated figures:
+- fig_kappa_price.png
+- fig_kappa_load.png
+- fig_kappa_welfare.png
+- fig_scalability_welfare_ratio.png
+- fig_scalability_iterations.png
+- fig_scalability_runtime.png
+- fig_monte_carlo_boxplot.png
