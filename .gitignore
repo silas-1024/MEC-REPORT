@@ -12,6 +12,7 @@
 *.snm
 *.vrb
 *.mw
+*.tex
 
 # Python
 __pycache__/
